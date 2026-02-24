@@ -1,4 +1,4 @@
-from a import Greeter
+from a import Greeting
 
 def run():
-    g = Greeter("hi")
+    g = Greeting("hi")

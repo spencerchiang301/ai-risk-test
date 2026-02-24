@@ -1,7 +1,7 @@
 # Greeter is deprecated
-from a import Greeter
+from a import Greeting
 
-class Example(Greeter):
+class Example(Greeting):
     def hello(self):
         pass
 
