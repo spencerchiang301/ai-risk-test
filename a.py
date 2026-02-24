@@ -1,6 +1,6 @@
-class Greeter:
+class Greeting:
     def say(self): pass
 
-class Another(Greeter):
+class Another(Greeting):
     def say(self): pass
 
